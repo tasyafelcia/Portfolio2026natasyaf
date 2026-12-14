@@ -1,7 +1,7 @@
 
-  # Light Version Website Design
+  # Natasya Felicia
 
-  This is a code bundle for Light Version Website Design. The original project is available at https://www.figma.com/design/TgoYpHhRhF3QjzXHxfQOmh/Light-Version-Website-Design.
+  This is a code bundle for Natasya Felicia. The original project is available at https://www.figma.com/design/TgoYpHhRhF3QjzXHxfQOmh/Light-Version-Website-Design.
 
   ## Running the code
 
